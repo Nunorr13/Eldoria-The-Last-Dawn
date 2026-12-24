@@ -4,6 +4,11 @@ O que mudou em cada versão, sem estragar a história: quando uma novidade revel
 
 Eldoria está em **alpha**. Nos números `0.33.2`, o do meio sobe com conteúdo novo e o último com correções e ajustes.
 
+## 0.33.3 · 24 de dezembro de 2026
+
+- Carregar um jogo guardado a meio de outro podia apagar o mapa explorado. Já não apaga.
+- Novo botão em Definições → Jogo: «Criar relatório». Grava no Ambiente de Trabalho um ficheiro de texto com o teu jogo e o teu computador, para mandares quando algo correr mal. Nada é enviado sozinho.
+
 ## 0.33.2 · 24 de dezembro de 2026
 
 - Carregar em Esc mesmo no fim de uma atualização já não fecha o jogo quando ele está a abrir.
