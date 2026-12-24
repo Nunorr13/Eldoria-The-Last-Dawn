@@ -2,7 +2,12 @@
 
 O que mudou em cada versão, sem estragar a história: quando uma novidade revela alguma coisa do enredo, aqui diz-se só que existe.
 
-Eldoria está em **alpha**. Nos números `0.33.1`, o do meio sobe com conteúdo novo e o último com correções e ajustes.
+Eldoria está em **alpha**. Nos números `0.33.2`, o do meio sobe com conteúdo novo e o último com correções e ajustes.
+
+## 0.33.2 · 24 de dezembro de 2026
+
+- Carregar em Esc mesmo no fim de uma atualização já não fecha o jogo quando ele está a abrir.
+- É a primeira versão que chega pela atualização automática: se tens a 0.33.1, basta abrires o jogo.
 
 ## 0.33.1 · 24 de dezembro de 2026
 

@@ -16,13 +16,20 @@
   <a href="CHANGELOG.md"><img alt="Novidades" src="https://img.shields.io/badge/NOVIDADES-de%20cada%20vers%C3%A3o-3a2a1c?style=for-the-badge&labelColor=3a2a1c"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/Nunorr13/Eldoria-The-Last-Dawn/releases/latest"><img alt="Última versão" src="https://img.shields.io/github/v/release/Nunorr13/Eldoria-The-Last-Dawn?style=flat-square&label=vers%C3%A3o&color=f2c766"></a>
+  <img alt="Estado: alpha" src="https://img.shields.io/badge/estado-alpha-c0392b?style=flat-square">
+  <img alt="Motor: Godot 4.8" src="https://img.shields.io/badge/Godot-4.8-478cbf?style=flat-square&logo=godotengine&logoColor=white">
+  <img alt="Windows 64 bits" src="https://img.shields.io/badge/Windows-64--bit-0078d4?style=flat-square">
+  <img alt="Idiomas: português e inglês" src="https://img.shields.io/badge/idiomas-PT%20%7C%20EN-6c8e3a?style=flat-square">
+  <img alt="Pixel art" src="https://img.shields.io/badge/arte-pixel%20art-8e5ba8?style=flat-square">
+</p>
+
 | | |
 |---|---|
 | **Género** | RPG de ação, mundo aberto, um jogador |
 | **Estado** | Alpha: joga-se do princípio ao fim, mas ainda há erros |
-| **Idiomas** | Português e inglês |
 | **Comandos** | Teclado e rato, ou comando de Xbox e PlayStation |
-| **Plataforma** | Windows de 64 bits |
 
 <table>
   <tr>
