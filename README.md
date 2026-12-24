@@ -135,7 +135,7 @@ Tudo o que muda em cada versão está nas **[notas de atualização](CHANGELOG.m
 
 ## Encontraste um erro?
 
-Conta-nos em **[Issues](https://github.com/Nunorr13/Eldoria-The-Last-Dawn/issues)**: o que estavas a fazer, onde, e uma captura de ecrã se puderes.
+Conta-nos em **[Issues](https://github.com/Nunorr13/Eldoria-The-Last-Dawn/issues)**: o que estavas a fazer, onde, e uma captura de ecrã se puderes!
 
 ---
 
