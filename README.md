@@ -108,8 +108,11 @@ Pesca, dados, o jogo de cartas *Três Coroas*, braço de ferro, música na taber
 
 A partir daí, o jogo **atualiza-se sozinho** quando o abres. Sem internet, abre na mesma.
 
-> O Windows pode avisar que não conhece o programa, porque não está assinado. Carrega em **Mais informações** e depois em
-> **Executar mesmo assim**, mas só se o descarregaste desta página.
+> O jogo não está assinado, por isso o Windows pode desconfiar dele. Se aparecer «O Windows protegeu o seu PC», carrega em
+> **Mais informações** e depois em **Executar mesmo assim**, mas só se o descarregaste desta página.
+>
+> Se aparecer **«O Controlo Inteligente de Aplicações bloqueou uma aplicação»** (Windows 11), não há como deixar passar só
+> o jogo: ele só abre com essa proteção desligada no computador todo. Pensa bem antes de o fazer.
 
 ## Controlos
 
