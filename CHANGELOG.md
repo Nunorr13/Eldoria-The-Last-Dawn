@@ -4,6 +4,10 @@ O que mudou em cada versão, sem estragar a história: quando uma novidade revel
 
 Eldoria está em **alpha**. Nos números `0.33.2`, o do meio sobe com conteúdo novo e o último com correções e ajustes.
 
+## 0.33.4 · 24 de dezembro de 2026
+
+- Desligar «Luzes dinâmicas» deixava algumas luzes acesas. Agora apaga todas.
+
 ## 0.33.3 · 24 de dezembro de 2026
 
 - Carregar um jogo guardado a meio de outro podia apagar o mapa explorado. Já não apaga.
