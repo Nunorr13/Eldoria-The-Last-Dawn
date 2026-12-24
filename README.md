@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/Nunorr13/Eldoria-The-Last-Dawn/releases/latest/download/Eldoria.zip"><img alt="Descarregar para Windows" src="https://img.shields.io/badge/DESCARREGAR-para%20Windows-f2c766?style=for-the-badge&labelColor=3a2a1c"></a>
   &nbsp;
-  <a href="https://github.com/Nunorr13/Eldoria-The-Last-Dawn/releases"><img alt="Novidades" src="https://img.shields.io/badge/NOVIDADES-de%20cada%20vers%C3%A3o-3a2a1c?style=for-the-badge&labelColor=3a2a1c"></a>
+  <a href="CHANGELOG.md"><img alt="Novidades" src="https://img.shields.io/badge/NOVIDADES-de%20cada%20vers%C3%A3o-3a2a1c?style=for-the-badge&labelColor=3a2a1c"></a>
 </p>
 
 | | |
@@ -121,6 +121,10 @@ A partir daí, o jogo **atualiza-se sozinho** quando o abres. Sem internet, abre
 | Pausa | Esc | Menu |
 
 Quase tudo pode ser mudado em **Controlos**. Nas Definições há paleta para daltónicos, menos clarões e texto maior.
+
+## O que mudou
+
+Tudo o que muda em cada versão está nas **[notas de atualização](CHANGELOG.md)**, sem estragar a história.
 
 ## Encontraste um erro?
 
