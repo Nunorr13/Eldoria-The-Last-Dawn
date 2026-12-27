@@ -4,6 +4,18 @@ O que mudou em cada versão, sem estragar a história: quando uma novidade revel
 
 Eldoria está em **alpha**. Nos números `0.33.2`, o do meio sobe com conteúdo novo e o último com correções e ajustes.
 
+## 0.33.6 · 27 de dezembro de 2026
+
+- Um obrigado ao streamer **mrpeter_pt** (Twitch), que jogou o Eldoria e ajudou a encontrar erros e coisas a melhorar.
+- Já não há cartuchos: as armas de fogo só precisam de recarregar. Os cartuchos que tinhas são-te pagos em coroas.
+- O sargento Krall aguenta menos pancada e bate com menos força.
+- Na primeira vez que abres a mochila, a personagem, o diário, as folhas ou o mapa, um cartão curto explica para que serve.
+- Passa-se por entre os arbustos e as roseiras, e os habitantes deixam de lá ficar presos.
+- A reação a uma prenda aparece na própria janela da prenda.
+- Numa conversa por causa de uma missão já não aparece a opção de dar uma prenda.
+- O título de uma missão aparece sempre ao meio do ecrã.
+- A chuva já não se ouve no menu inicial.
+
 ## 0.33.5 · 25 de dezembro de 2026
 
 - Dentro das casas, andar para lá da porta levava para fora do mapa, num corredor sem fim. Agora a saída trava-te: sai-se com [E], como antes.
