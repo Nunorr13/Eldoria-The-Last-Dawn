@@ -4,6 +4,13 @@ O que mudou em cada versão, sem estragar a história: quando uma novidade revel
 
 Eldoria está em **alpha**. Nos números `0.33.2`, o do meio sobe com conteúdo novo e o último com correções e ajustes.
 
+## 0.33.5 · 25 de dezembro de 2026
+
+- Dentro das casas, andar para lá da porta levava para fora do mapa, num corredor sem fim. Agora a saída trava-te: sai-se com [E], como antes.
+- Os habitantes voltam a ter nomes que condizem com quem são.
+- Em «Carregar jogo», os botões já não ficam escritos por cima da data.
+- Dentro das casas, o mapa do relógio já não mostra uma risca a descer da porta.
+
 ## 0.33.4 · 24 de dezembro de 2026
 
 - Desligar «Luzes dinâmicas» deixava algumas luzes acesas. Agora apaga todas.
