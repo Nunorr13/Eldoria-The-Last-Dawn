@@ -4,6 +4,12 @@ O que mudou em cada versão, sem estragar a história: quando uma novidade revel
 
 Eldoria está em **alpha**. Nos números `0.33.2`, o do meio sobe com conteúdo novo e o último com correções e ajustes.
 
+## 0.33.7 · 28 de dezembro de 2026
+
+- O menu inicial passa a mostrar o que mudou em cada atualização. Para reler, clica no número da versão.
+- As dicas e os cartões que explicam os menus aparecem só uma vez, e não em cada jogo novo.
+- Corrigidas duas situações em que a história principal podia ficar presa por se perder um item. Quem já estava preso recupera-o ao voltar ao local.
+
 ## 0.33.6 · 27 de dezembro de 2026
 
 - Um obrigado ao streamer **mrpeter_pt** (Twitch), que jogou o Eldoria e ajudou a encontrar erros e coisas a melhorar.
