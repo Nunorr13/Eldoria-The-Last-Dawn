@@ -4,6 +4,13 @@ O que mudou em cada versão, sem estragar a história: quando uma novidade revel
 
 Eldoria está em **alpha**. Nos números `0.33.2`, o do meio sobe com conteúdo novo e o último com correções e ajustes.
 
+## 0.34.0 · 30 de dezembro de 2026
+
+- O Elias passa a anotar no Diário o que há para fazer, num separador novo. Cada coisa que fizeres risca uma linha, e há títulos e peças para a casa.
+- Os avisos e as dicas aparecem ao fundo do ecrã, bem visíveis, e esperam pelo fim das lutas (as dicas sobre o combate continuam a aparecer durante). Um livro junto ao relógio lembra que há anotações por ler.
+- A gravação passa a guardar uma cópia da anterior. Um save estragado já não aparece como espaço vazio.
+- A paragem da diligência passa a dizer que ali há cavalos e apetrechos.
+
 ## 0.33.7 · 28 de dezembro de 2026
 
 - O menu inicial passa a mostrar o que mudou em cada atualização. Para reler, clica no número da versão.
